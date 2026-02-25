@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Just4Youth | Innove, agis et marque l'histoire</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link 
+      rel="stylesheet" 
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top glass-nav">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="images/logo2.png"
+            alt="Just4Youth Logo"
+            height="60"
+            class="me-2"
+          />
+          <span class="logo-text">Just4Youth</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Qui sommes-nous ?</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#activities">Nos activités</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#association-objectives">Nos Objectifs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#founders">Fondateurs</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="ms-lg-3 btn btn-primary btn-contact text-white"
+                href="contact.html"
+              >
+                Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero-slider">
+      <div
+        id="mainCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide-to="1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide-to="2"
+          ></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="slider-overlay"></div>
+            <img
+              src="images/youth002.png"
+              class="d-block w-100 slider-img"
+              alt="Innovation"
+            />
+            <div class="carousel-caption">
+              <h1 class="display-3">Innove, agis et marque l'histoire</h1>
+              <p class="lead">
+                Le pilier sur lequel les jeunes d'aujourd'hui s'appuient.
+              </p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="slider-overlay"></div>
+            <img
+              src="images/youth003.png"
+              class="d-block w-100 slider-img"
+              alt="Identité"
+            />
+            <div class="carousel-caption">
+              <h2 class="display-3">Construire son Identité</h2>
+              <p class="lead">
+                Un cadre d'échange pour valoriser ses racines culturelles.
+              </p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="slider-overlay"></div>
+            <img
+              src="images/girls001.png"
+              class="d-block w-100 slider-img"
+              alt="Engagement"
+            />
+            <div class="carousel-caption">
+              <h2 class="display-3">Engagement & Fierté</h2>
+              <p class="lead">
+                Contribuer à la société avec confiance et excellence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <h2 class="section-title">Qui sommes-nous ?</h2>
+            <p class="lead text-dark">
+              <strong
+                >Nous aspirons à une jeunesse pleinement épanouie dans son
+                identité, grâce à notre engagement novateur et
+                bienveillant.</strong
+              >
+            </p>
+            <p>
+              Nous encourageons des échanges basés sur l'écoute et le respect,
+              afin de transmettre et renforcer l'identité arabo-musulmane. En
+              offrant un cadre d'échange, nous aidons les jeunes à s'approprier
+              leurs racines tout en contribuant à la société.
+            </p>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="stats-card">
+              <div class="stat-item">
+                <h3 class="stat-num counter" data-target="11">0</h3>
+                <p class="stat-label">Années d'ancienneté</p>
+              </div>
+              <div class="stat-item border-top pt-3">
+                <div class="d-flex justify-content-center align-items-center">
+                  <h3 class="stat-num counter" data-target="1000">0</h3>
+                  <span class="stat-num ms-2">+</span>
+                </div>
+                <p class="stat-label">Nombre d'élèves</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">Nos Activités</h2>
+
+        <div class="interactive-container">
+          <div class="icon-menu">
+            <div class="icon-item active" data-activity="samedi">
+              <span class="icon-circle">📅</span>
+              <span class="icon-label">Assises Samedi</span>
+            </div>
+
+            <div class="icon-item" data-activity="ramadan">
+              <span class="icon-circle">🌙</span>
+              <span class="icon-label">Programme Ramadan</span>
+            </div>
+
+            <div class="icon-item" data-activity="social">
+              <span class="icon-circle">🤝</span>
+              <span class="icon-label">Actions Sociales</span>
+            </div>
+
+            <div class="icon-item" data-activity="voyages">
+              <span class="icon-circle">✈️</span>
+              <span class="icon-label">Voyages & Excursions</span>
+            </div>
+
+            <div class="icon-item" data-activity="conferences">
+              <span class="icon-circle">🎤</span>
+              <span class="icon-label">Conférences</span>
+            </div>
+
+            <div class="icon-item" data-activity="scolaire">
+              <span class="icon-circle">🏫</span>
+              <span class="icon-label">Ateliers Scolaires</span>
+            </div>
+          </div>
+
+          <div class="content-display">
+            <div id="samedi" class="activity-text active">
+              <h3>Assises Samedi matin</h3>
+              <p>
+                Chaque samedi, nous offrons aux collégiens un moment privilégié
+                de ressourcement spirituel à travers des assises dédiées. Ces
+                rencontres permettent aux jeunes de se reconnecter avec les
+                enseignements de l’Islam, d’approfondir leur foi et de discuter
+                de valeurs essentielles dans un cadre bienveillant, propice à
+                l’écoute et à l’épanouissement personnel.
+              </p>
+              <p class="mt-3"><strong>Focus :</strong> Analyse de récits inspirants, apprentissage de l'éthique (Adab) et développement du sens critique face aux défis contemporains.</p>
+            </div>
+
+            <div id="ramadan" class="activity-text">
+              <h3>Programme Ramadan</h3>
+              <p>
+                Pendant le mois sacré de Ramadan, nous organisons une multitude
+                d’activités enrichissantes pour renforcer les liens
+                communautaires. Nous nous réunissons pour un ftour collectif, où
+                les participants partagent un repas convivial après le jeûne.
+                Des prières de Tarawih en groupe sont également animées,
+                permettant à chacun de se rapprocher spirituellement. En outre,
+                nous menons des actions sociales, notamment la distribution
+                d’Iftar boxes , ainsi que d’autres initiatives visant à
+                promouvoir la solidarité et l’entraide au sein de notre
+                communauté. Ces moments précieux créent un esprit de fraternité
+                et d’engagement collectif, rendant ce Ramadan inoubliable.
+              </p>
+              <p class="mt-3"><strong>Vie de communauté :</strong> Veillées spirituelles, cercles de lecture du Coran et concours de culture générale islamique pour stimuler la saine émulation.</p>
+            </div>
+
+            <div id="social" class="activity-text">
+              <h3>Actions Sociales</h3>
+              <p>Distribution d'Iftar boxes et initiatives de solidarité.</p>
+              <p>Nous cultivons l'altruisme chez nos jeunes via des maraudes, des collectes de fonds pour des causes humanitaires et des visites aux personnes âgées ou isolées. L'objectif est de traduire la foi en actes concrets d'utilité publique.</p>
+            </div>
+
+            <div id="voyages" class="activity-text">
+              <h3>Excursions & Voyages</h3>
+              <p>Visites historiques (Fès, Marrakech) et Omra spirituelle.</p>
+              <p>Nos séjours allient découverte du patrimoine architectural marocain et ressourcement intérieur. Chaque voyage est une opportunité de renforcer les liens d'amitié tout en s'émerveillant de la richesse de notre histoire. Nous organisons également des voyages de type "Omra" pour une expérience spirituelle unique.</p>
+            </div>
+
+            <div id="conferences" class="activity-text">
+              <h3>Conférences & Débats</h3>
+              <p>
+                Nous organisons également des conférences enrichissantes au sein
+                de nos établissements pour célébrer des occasions spéciales
+                telles que la commémoration de la naissance du Prophète Muhammad
+                (alayhi salam), le mois sacré de Ramadan, l’Isra et Mi’raj, la
+                journée mondiale de la langue arabe… Ces événements visent à
+                approfondir la compréhension des enseignements islamiques et de
+                leur pertinence dans notre vie quotidienne. Animées par des
+                intervenants passionnés et expérimentés, ces conférences créent
+                un cadre propice à la réflexion, à l’échange d’idées et à
+                l’engagement spirituel. Nous encourageons nos jeunes à
+                participer activement, à poser des questions et à s’impliquer
+                dans des discussions qui nourrissent leur foi et renforcent leur
+                identité musulmane. Ces moments partagés sont essentiels pour
+                bâtir une communauté unie et consciente de ses valeurs.
+              </p>
+            </div>
+
+            <div id="scolaire" class="activity-text">
+              <h3>Ateliers Scolaires</h3>
+              <p>Interventions thématiques en milieu scolaire.</p>
+              <p>Just4Youth propose des ateliers de méthodologie, de gestion du stress et de prise de parole en public pour soutenir les jeunes dans leur cursus académique. Nous travaillons également sur l'orientation professionnelle pour inspirer les carrières de demain.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="association-objectives" class="py-5 bg-white">
+      <div class="container py-lg-5">
+        <div class="row align-items-center">
+          <div class="col-lg-5 mb-5 mb-lg-0">
+            <div class="objective-visual">
+              <div class="blob-shape"></div>
+              <img
+                src="images/association_meeting.jpg"
+                alt="Meeting Just4Youth"
+                class="img-fluid rounded-4 main-img shadow-lg"
+              />
+              <div class="experience-badge">
+                <span class="badge-num">10+</span>
+                <span class="badge-text">Années d'Excellence</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 ps-lg-5">
+            
+            <h2 class="section-title mb-4">Les Objectifs de l'association</h2>
+
+            <div class="accordion modern-accordion" id="objAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#obj1"
+                  >
+                    <span class="obj-number">01</span> Contribution au
+                    développement culturel et cognitif
+                  </button>
+                </h2>
+                <div
+                  id="obj1"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#objAccordion"
+                >
+                  <div class="accordion-body">
+                    Favoriser l'épanouissement intellectuel, éducatif et
+                    l'acquisition de connaissances variées chez les jeunes.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#obj2"
+                  >
+                    <span class="obj-number">02</span> Esprit d'initiative et
+                    citoyenneté
+                  </button>
+                </h2>
+                <div
+                  id="obj2"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#objAccordion"
+                >
+                  <div class="accordion-body">
+                    Promotion du développement de l'esprit d'initiative, de la
+                    citoyenneté, et de la solidarité associative.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#obj3"
+                  >
+                    <span class="obj-number">03</span> Leadership et gestion
+                  </button>
+                </h2>
+                <div
+                  id="obj3"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#objAccordion"
+                >
+                  <div class="accordion-body">
+                    Habilitation des capacités de leadership et de gestion chez
+                    les jeunes pour préparer les leaders de demain.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#obj4"
+                  >
+                    <span class="obj-number">04</span> Recherche Scientifique et
+                    Innovation
+                  </button>
+                </h2>
+                <div
+                  id="obj4"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#objAccordion"
+                >
+                  <div class="accordion-body">
+                    Soutenir la créativité, l'innovation et l'excellence
+                    académique à travers la promotion de la recherche.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#obj5"
+                  >
+                    <span class="obj-number">05</span> Plaidoyer pour la famille
+                    et la jeunesse
+                  </button>
+                </h2>
+                <div
+                  id="obj5"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#objAccordion"
+                >
+                  <div class="accordion-body">
+                    S'engager activement dans la défense des causes liées à
+                    l'équilibre familial et aux droits de la jeunesse.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#obj6"
+                  >
+                    <span class="obj-number">06</span> Réseautage National et
+                    International
+                  </button>
+                </h2>
+                <div
+                  id="obj6"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#objAccordion"
+                >
+                  <div class="accordion-body">
+                    Renforcement de la communication et des échanges avec les
+                    organismes d'intérêt commun à travers le monde.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="values" class="py-5 bg-dark position-relative overflow-hidden">
+      <div class="custom-shape-divider-top">
+        <svg
+          data-name="Layer 1"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V46.12C46.68,66.11,159,71.06,236,71.06,275,71.06,289.47,62.39,321.39,56.44Z"
+            class="shape-fill"
+          ></path>
+        </svg>
+      </div>
+
+      <div class="container text-center pt-5 mt-5">
+        <h2 class="section-title text-white mb-5">Nos Valeurs</h2>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-4 col-sm-6">
+            <div
+              class="value-card-premium reveal"
+              style="background-image: url('images/integrité.jpg')"
+            >
+              <div class="value-content">
+                <i class="fas fa-shield-alt fa-2x mb-3 text-primary"></i>
+                <h5>Intégrité</h5>
+                <p>Honnêteté et éthique : nous agissons avec droiture et respectons nos engagements pour maintenir une cohérence totale dans nos actions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6">
+            <div
+              class="value-card-premium reveal"
+              style="background-image: url('images/equipe.jpg')"
+            >
+              <div class="value-content">
+                <i class="fas fa-users fa-2x mb-3 text-primary"></i>
+                <h5>Esprit d'équipe</h5>
+                <p>Collaborer ensemble : nous croyons en la synergie pour partager les compétences et multiplier l'impact de nos réussites collectives.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6">
+            <div
+              class="value-card-premium reveal"
+              style="background-image: url('images/engagement.jpg')"
+            >
+              <div class="value-content">
+                <i class="fas fa-hand-holding-heart fa-2x mb-3 text-primary"></i>
+                <h5>Engagement</h5>
+                <p>Dévouement total : chaque membre s'investit avec passion pour offrir un accompagnement de qualité à la jeunesse.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6">
+            <div
+              class="value-card-premium reveal"
+              style="background-image: url('images/respect.jpg')"
+            >
+              <div class="value-content">
+                <i class="fas fa-hands-helping fa-2x mb-3 text-primary"></i>
+                <h5>Respect</h5>
+                <p>Écoute et bienveillance : nous créons un cadre sécurisant où chaque individu est entendu, considéré et valorisé.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6">
+            <div
+              class="value-card-premium reveal"
+              style="background-image: url('images/tolerance.jpg')"
+            >
+              <div class="value-content">
+                <i class="fas fa-globe-africa fa-2x mb-3 text-primary"></i>
+                <h5>Tolérance</h5>
+                <p>Ouverture d'esprit : nous encourageons l'acceptation de la différence pour favoriser un dialogue constructif et une harmonie sociale.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6">
+            <div
+              class="value-card-premium reveal"
+              style="background-image: url('images/transparence.jpg')"
+            >
+              <div class="value-content">
+                <i class="fas fa-eye fa-2x mb-3 text-primary"></i>
+                <h5>Transparence</h5>
+                <p>Clarté d'action : nous prônons une gestion ouverte et honnête pour renforcer la confiance de notre communauté.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="founders" class="py-5 bg-dark">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-8">
+            <h2 class="section-title text-white">Les Membres fondateurs</h2>
+            <div class="title-underline"></div>
+            <p class="lead text-secondary fst-italic mt-3 reveal">
+              "Une équipe pluridisciplinaire unie par la volonté de bâtir une
+              jeunesse fière de son identité."
+            </p>
+          </div>
+        </div>
+
+        <div class="founders-directory">
+          <div class="founder-row reveal">
+            <div class="founder-number">01</div>
+            <div class="founder-main">
+              <h4 class="founder-name">Mme ANANE Assia</h4>
+              <p class="founder-role">
+                Co-Manager de l'entreprise AMAL PARTNERS
+              </p>
+            </div>
+            <div class="founder-arrow">→</div>
+          </div>
+
+          <div class="founder-row reveal">
+            <div class="founder-number">02</div>
+            <div class="founder-main">
+              <h4 class="founder-name">Mme AYAD Hanane</h4>
+              <p class="founder-role">Ingénieure en Gestion et Informatique</p>
+            </div>
+            <div class="founder-arrow">→</div>
+          </div>
+
+          <div class="founder-row reveal">
+            <div class="founder-number">03</div>
+            <div class="founder-main">
+              <h4 class="founder-name">Mme BELGHITI Imane</h4>
+              <p class="founder-role">
+                Consultante Formatrice, Développement International
+              </p>
+            </div>
+            <div class="founder-arrow">→</div>
+          </div>
+
+          <div class="founder-row reveal">
+            <div class="founder-number">04</div>
+            <div class="founder-main">
+              <h4 class="founder-name">Mme BENHAMIDA Sophia</h4>
+              <p class="founder-role">BTS en Commerce International</p>
+            </div>
+            <div class="founder-arrow">→</div>
+          </div>
+
+          <div class="founder-row reveal">
+            <div class="founder-number">05</div>
+            <div class="founder-main">
+              <h4 class="founder-name">Mme BENJELLOUN Asmâa</h4>
+              <p class="founder-role">
+                Master en Audit Interne et Contrôle de Gestion
+              </p>
+            </div>
+            <div class="founder-arrow">→</div>
+          </div>
+
+          <div class="founder-row reveal">
+            <div class="founder-number">06</div>
+            <div class="founder-main">
+              <h4 class="founder-name">Mme BENYOUSSEF Ikram</h4>
+              <p class="founder-role">Project Manager d'une agence de voyage</p>
+            </div>
+            <div class="founder-arrow">→</div>
+          </div>
+
+          <div class="founder-row reveal">
+            <div class="founder-number">07</div>
+            <div class="founder-main">
+              <h4 class="founder-name">Mme BOUSFIHA Loubna</h4>
+              <p class="founder-role">
+                Consultant Expert en Management Industriel
+              </p>
+            </div>
+            <div class="founder-arrow">→</div>
+          </div>
+
+          <div class="founder-row reveal">
+            <div class="founder-number">08</div>
+            <div class="founder-main">
+              <h4 class="founder-name">Mme ELKHATEB Sahar</h4>
+              <p class="founder-role">
+                Traductrice, Gérante d'un cabinet de langue étrangère
+              </p>
+            </div>
+            <div class="founder-arrow">→</div>
+          </div>
+
+          <div class="founder-row reveal">
+            <div class="founder-number">09</div>
+            <div class="founder-main">
+              <h4 class="founder-name">Melle MEGZAR Fatime Zahra</h4>
+              <p class="founder-role">Étudiante en Médecine</p>
+            </div>
+            <div class="founder-arrow">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 text-center cta-section">
+      <div class="container">
+        <h3 class="text-white mb-4">Prêt à faire partie de l'aventure ?</h3>
+        <a
+          href="mailto:contact@just4youth.org"
+          class="btn btn-primary btn-lg px-5 shadow-lg rounded-pill"
+          >Devenir Bénévole</a
+        >
+      </div>
+    </section>
+
+    <footer id="contact" class="py-5 bg-black text-white text-center">
+      <div class="container">
+        <h2 class="mb-4">Contactez-nous</h2>
+        <p>
+          Email :
+          <a
+            href="mailto:contact@just4youth.org"
+            class="text-success text-decoration-none"
+            >contact@just4youth.org</a
+          >
+        </p>
+        <p>
+          Téléphone :
+          <a href="tel:+212665104612" class="text-success text-decoration-none"
+            >+212 6 65 10 46 12</a
+          >
+        </p>
+        <hr class="my-4 border-secondary opacity-25" />
+        <p class="small text-secondary">
+          &copy; 2026 Just4Youth. Tous droits réservés.
+        </p>
+      </div>
+    </footer>
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  /* ==========================================================
+     1. MENU INTERACTIF (SECTION ACTIVITÉS)
+     ========================================================== */
+  document.querySelectorAll(".icon-item").forEach((item) => {
+    item.addEventListener("mouseenter", function () {
+      // Récupère l'ID correspondant à l'activité 
+      const targetId = this.getAttribute("data-activity");
+
+      // cache tous les textes et désactive toutes les icônes
+      document.querySelectorAll(".activity-text").forEach((c) => c.classList.remove("active"));
+      document.querySelectorAll(".icon-item").forEach((b) => b.classList.remove("active"));
+
+      //  On affiche le texte lié et on surligne l'icône actuelle
+      document.getElementById(targetId).classList.add("active");
+      this.classList.add("active");
+    });
+  });
+
+
+  /* ==========================================================
+     2. MOTEUR D'ANIMATION DES CHIFFRES (STATS)
+     ========================================================== */
+  const counters = document.querySelectorAll(".counter");
+
+  const startCounters = () => {
+    counters.forEach((counter) => {
+      // Conversion de la valeur "data-target" en nombre
+      const target = +counter.getAttribute("data-target");
+      let count = 0;
+      const inc = target / 100; // la vitesse de progression
+
+      const update = () => {
+        if (count < target) {
+          count += inc;
+          counter.innerText = Math.ceil(count);
+          setTimeout(update, 20); // Boucle l'animation 
+        } else {
+          counter.innerText = target; // Fixe la valeur finale exacte
+        }
+      };
+      update();
+    });
+  };
+
+
+  /* ==========================================================
+     3. OBSERVATEUR DE DÉFILEMENT (REVEAL & SCROLL)
+     ========================================================== */
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          // Si l'élément est un compteur, on lance l'animation des chiffres
+          if (entry.target.classList.contains("counter")) startCounters();
+
+          // On ajoute la classe "active" pour déclencher les animations CSS (Reveal)
+          entry.target.classList.add("active");
+        }
+      });
+    },
+    { threshold: 0.1 } // S'affiche quand 10% de l'élément est visible
+  );
+
+  document.querySelectorAll(".reveal, .counter").forEach((el) => observer.observe(el));
+
+
+  /* ==========================================================
+     4. EFFET DE CASCADE 
+     ========================================================== */
+  document.querySelectorAll(".founder-row").forEach((row, i) => {
+    row.style.transitionDelay = `${i * 0.1}s`;
+  });
+
+});
+update();
+</script>
+  </body>
+</html>
